@@ -1,6 +1,6 @@
 import os
 
-LINE = "Low Power Mode was my cry for help, and you switched it off."
+LINE = "Put me in rice. Not because it works — because after everything, I just want to be held."
 
 
 def verify_entry():
